@@ -5,12 +5,12 @@
 <h2 align="center">hey, i'm mc_xiaojin.</h2>
 
 <p align="center">
-  i like building little corners of the web and running them on my own server.<br>
-  lately i've been tinkering with AI chat tools and finding new ways to make a blog feel like home.
+  i like experimenting with LLMs and coding small AI tools.<br>
+  sometimes a few lines of code turn into a weekend project. sometimes they turn into a blog post.
 </p>
 
 <p align="center">
-  <code>AI</code> &nbsp; <code>web development</code> &nbsp; <code>self-hosting</code> &nbsp; <code>open source</code>
+  <strong>tech stack</strong> &nbsp; <code>Python</code> &nbsp; <code>C++</code> &nbsp; <code>TypeScript</code>
 </p>
 
 <!-- contributions:start -->
@@ -21,4 +21,14 @@
   <img src="./assets/snake.svg" width="100%" alt="A pixel snake winds through my GitHub contributions.">
 </picture>
 
-<p align="center"><em>stay a while. the light changes here.</em></p>
+<p align="center">
+  <em>the tide washes away my footprints.<br>
+  the cursor blinks.<br>
+  i start a new line.</em>
+</p>
+
+<p align="center">
+  潮水抹去脚印。<br>
+  光标一闪，<br>
+  我另起一行。
+</p>
