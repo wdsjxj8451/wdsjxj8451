@@ -1,0 +1,36 @@
+name: Refresh contribution snake
+
+on:
+  schedule:
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+
+permissions:
+  contents: write
+
+concurrency: contribution-snake
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?color_snake=#524374&color_dots=#f1edf5,#ffd0a1,#ff9a80,#db6581,#914e81
+            assets/snake-dark.svg?palette=github-dark&color_snake=#ffda89&color_dots=#25263b,#584875,#97618d,#ed8c84,#ffbb88
+      - name: Publish changed artwork
+        run: |
+          git add assets/snake.svg assets/snake-dark.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh contribution snake'
+            git push
+          fi
