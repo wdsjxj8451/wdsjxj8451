@@ -1,0 +1,36 @@
+name: Update scenery and pull requests
+
+on:
+  schedule:
+    # 06:00, 10:00, 17:00 and 19:00 in Beijing
+    - cron: '0 2,9,11,22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['README.md', '.github/workflows/profile.yml', '.github/profile.mjs']
+
+permissions:
+  contents: write
+
+concurrency: contribution-snake
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: main
+      - name: Select the scene and sync public pull requests
+        run: node .github/profile.mjs
+      - name: Publish changes
+        if: success() || failure()
+        run: |
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update profile scenery and contributions'
+            git push
+          fi
