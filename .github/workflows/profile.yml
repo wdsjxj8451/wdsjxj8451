@@ -2,8 +2,8 @@ name: Update scenery and pull requests
 
 on:
   schedule:
-    # 06:00, 10:00, 17:00 and 19:00 in Beijing
-    - cron: '0 2,9,11,22 * * *'
+    # Refresh PRs hourly, away from the top of the hour. The script selects the Beijing-time scene.
+    - cron: '7 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
