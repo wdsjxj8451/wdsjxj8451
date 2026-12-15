@@ -2,13 +2,8 @@ name: Update scenery and pull requests
 
 on:
   schedule:
-    # Hourly refresh, with extra checks during the four Beijing scene changes.
-    - cron: '3 * * * *'
-    - cron: '18,33,48 2,9,11,22 * * *'
-  workflow_run:
-    workflows: ['Refresh contribution snake']
-    types: [completed]
-    branches: [main]
+    # Check at :03 and :33 during the 06, 10, 17 and 19 hours in Beijing (UTC+8).
+    - cron: '3,33 2,9,11,22 * * *'
   workflow_dispatch:
   push:
     branches: [main]
