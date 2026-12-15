@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync } from 'node:fs';
+import { accessSync, readFileSync, writeFileSync } from 'node:fs';
 
 function sceneAt(date) {
   const hour = (date.getUTCHours() + 8) % 24;
@@ -38,11 +38,15 @@ async function contributions(owner) {
 }
 
 const file = 'README.md';
-const scene = sceneAt(new Date());
-const readme = readFileSync(file, 'utf8').replace(
-  /src="\.\/assets\/(dawn|day|sunset|night)\.gif"/,
-  `src="./assets/${scene}.gif"`,
-);
+const now = new Date();
+const scene = sceneAt(now);
+const image = `./assets/${scene}.gif`;
+accessSync(image);
+const banner = /src="\.\/assets\/(dawn|day|sunset|night)\.gif"/;
+const original = readFileSync(file, 'utf8');
+if (!banner.test(original)) throw new Error('Missing profile banner');
+const readme = original.replace(banner, `src="${image}"`);
+console.log(`Beijing ${now.toLocaleString('en-GB', { timeZone: 'Asia/Shanghai' })} — ${image}`);
 const region = /<!-- contributions:start -->[\s\S]*?<!-- contributions:end -->/;
 if (!region.test(readme)) throw new Error('Missing contribution markers');
 try {
