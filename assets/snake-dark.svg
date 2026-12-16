@@ -215,9 +215,9 @@ rect{fill:#25263b}
 @keyframes eat365{55.63380%,100%{fill:#25263b}}
 .p365{fill:#97618d;animation:bar365 14200ms steps(1) infinite}
 @keyframes bar365{0%{opacity:0}55.63380%,100%{opacity:1}}
-.d366{fill:#ed8c84;animation:eat366 14200ms steps(1) infinite}
+.d366{fill:#ffbb88;animation:eat366 14200ms steps(1) infinite}
 @keyframes eat366{56.33803%,100%{fill:#25263b}}
-.p366{fill:#ed8c84;animation:bar366 14200ms steps(1) infinite}
+.p366{fill:#ffbb88;animation:bar366 14200ms steps(1) infinite}
 @keyframes bar366{0%{opacity:0}56.33803%,100%{opacity:1}}
 .d339{fill:#584875;animation:eat339 14200ms steps(1) infinite}
 @keyframes eat339{59.85915%,100%{fill:#25263b}}
