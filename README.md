@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/night.gif" width="100%" alt="A cat on a fence looks out across the bay from a seaside cottage.">
+  <img src="./assets/sunset.gif" width="100%" alt="A cat on a fence looks out across the bay from a seaside cottage.">
 </p>
 
 <h2 align="center">hey, i'm mc_xiaojin.</h2>
