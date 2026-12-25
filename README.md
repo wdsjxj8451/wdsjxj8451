@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/sunset.gif" width="100%" alt="A cat on a fence looks out across the bay from a seaside cottage.">
+  <img src="./assets/night.gif" width="100%" alt="A cat on a fence looks out across the bay from a seaside cottage.">
 </p>
 
 <h2 align="center">hey, i'm mc_xiaojin.</h2>
@@ -19,11 +19,11 @@
 
 <table>
 <tr><th>Pull request</th><th>Contribution</th><th>Status</th></tr>
+<tr><td><a href="https://github.com/yetone/alma/pull/129">yetone/alma#129</a></td><td>fix(desktop-native): keep Save configuration visible while editing a project</td><td>Open</td></tr>
+<tr><td><a href="https://github.com/yetone/alma/pull/128">yetone/alma#128</a></td><td>fix(desktop-native): show Herdr agents in Project and GTD sidebars</td><td>Open</td></tr>
+<tr><td><a href="https://github.com/yetone/alma/pull/127">yetone/alma#127</a></td><td>fix(desktop-native): show unread replies and requests from Alma’s main chat</td><td>Open</td></tr>
 <tr><td><a href="https://github.com/Ciao1019/ArcMD/pull/364">Ciao1019/ArcMD#364</a></td><td>fix(editor): honor URL decoding in the link editor</td><td>Merged</td></tr>
 <tr><td><a href="https://github.com/du2333/flare-stack-blog/pull/347">du2333/flare-stack-blog#347</a></td><td>feat(posts): import Markdown files and their images as drafts</td><td>Merged</td></tr>
-<tr><td><a href="https://github.com/Ciao1019/ArcMD/pull/348">Ciao1019/ArcMD#348</a></td><td>feat(editor): optionally decode Unicode in pasted URL labels</td><td>Merged</td></tr>
-<tr><td><a href="https://github.com/yituorou/meatshell/pull/637">yituorou/meatshell#637</a></td><td>feat(sftp): 在下载设置中加入断点续传</td><td>Merged</td></tr>
-<tr><td><a href="https://github.com/tldr-pages/tldr/pull/26030">tldr-pages/tldr#26030</a></td><td>pip-check: add Chinese translation</td><td>Merged</td></tr>
 </table>
 
 <!-- contributions:end -->
