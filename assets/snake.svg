@@ -233,6 +233,10 @@ rect{fill:#f1edf5}
 @keyframes eat368{58.33333%,100%{fill:#f1edf5}}
 .p368{fill:#ffd0a1;animation:bar368 14400ms steps(1) infinite}
 @keyframes bar368{0%{opacity:0}58.33333%,100%{opacity:1}}
+.d369{fill:#ffd0a1;animation:eat369 14400ms steps(1) infinite}
+@keyframes eat369{59.02778%,100%{fill:#f1edf5}}
+.p369{fill:#ffd0a1;animation:bar369 14400ms steps(1) infinite}
+@keyframes bar369{0%{opacity:0}59.02778%,100%{opacity:1}}
 .d362{fill:#ff9a80;animation:eat362 14400ms steps(1) infinite}
 @keyframes eat362{59.72222%,100%{fill:#f1edf5}}
 .p362{fill:#ff9a80;animation:bar362 14400ms steps(1) infinite}
@@ -619,33 +623,34 @@ rect{fill:#f1edf5}
 <rect x="834" y="34" width="12" height="12" rx="2"/>
 <rect x="834" y="50" width="12" height="12" rx="2"/>
 <rect class="d368" x="834" y="66" width="12" height="12" rx="2"/>
-<rect x="834" y="82" width="12" height="12" rx="2"/>
+<rect class="d369" x="834" y="82" width="12" height="12" rx="2"/>
 <rect x="834" y="98" width="12" height="12" rx="2"/>
-<rect class="p154" x="2.00" y="124" width="33.76" height="8"/>
-<rect class="p161" x="35.76" y="124" width="33.76" height="8"/>
-<rect class="p168" x="69.52" y="124" width="33.76" height="8"/>
-<rect class="p175" x="103.28" y="124" width="33.76" height="8"/>
-<rect class="p166" x="137.04" y="124" width="33.76" height="8"/>
-<rect class="p160" x="170.80" y="124" width="33.76" height="8"/>
-<rect class="p195" x="204.56" y="124" width="33.76" height="8"/>
-<rect class="p216" x="238.32" y="124" width="33.76" height="8"/>
-<rect class="p213" x="272.08" y="124" width="33.76" height="8"/>
-<rect class="p259" x="305.84" y="124" width="33.76" height="8"/>
-<rect class="p266" x="339.60" y="124" width="33.76" height="8"/>
-<rect class="p290" x="373.36" y="124" width="33.76" height="8"/>
-<rect class="p317" x="407.12" y="124" width="33.76" height="8"/>
-<rect class="p315" x="440.88" y="124" width="33.76" height="8"/>
-<rect class="p343" x="474.64" y="124" width="33.76" height="8"/>
-<rect class="p357" x="508.40" y="124" width="33.76" height="8"/>
-<rect class="p364" x="542.16" y="124" width="33.76" height="8"/>
-<rect class="p358" x="575.92" y="124" width="33.76" height="8"/>
-<rect class="p359" x="609.68" y="124" width="33.76" height="8"/>
-<rect class="p360" x="643.44" y="124" width="33.76" height="8"/>
-<rect class="p368" x="677.20" y="124" width="33.76" height="8"/>
-<rect class="p362" x="710.96" y="124" width="33.76" height="8"/>
-<rect class="p335" x="744.72" y="124" width="33.76" height="8"/>
-<rect class="p333" x="778.48" y="124" width="33.76" height="8"/>
-<rect class="p332" x="812.24" y="124" width="33.76" height="8"/>
+<rect class="p154" x="2.00" y="124" width="32.46" height="8"/>
+<rect class="p161" x="34.46" y="124" width="32.46" height="8"/>
+<rect class="p168" x="66.92" y="124" width="32.46" height="8"/>
+<rect class="p175" x="99.38" y="124" width="32.46" height="8"/>
+<rect class="p166" x="131.85" y="124" width="32.46" height="8"/>
+<rect class="p160" x="164.31" y="124" width="32.46" height="8"/>
+<rect class="p195" x="196.77" y="124" width="32.46" height="8"/>
+<rect class="p216" x="229.23" y="124" width="32.46" height="8"/>
+<rect class="p213" x="261.69" y="124" width="32.46" height="8"/>
+<rect class="p259" x="294.15" y="124" width="32.46" height="8"/>
+<rect class="p266" x="326.62" y="124" width="32.46" height="8"/>
+<rect class="p290" x="359.08" y="124" width="32.46" height="8"/>
+<rect class="p317" x="391.54" y="124" width="32.46" height="8"/>
+<rect class="p315" x="424.00" y="124" width="32.46" height="8"/>
+<rect class="p343" x="456.46" y="124" width="32.46" height="8"/>
+<rect class="p357" x="488.92" y="124" width="32.46" height="8"/>
+<rect class="p364" x="521.38" y="124" width="32.46" height="8"/>
+<rect class="p358" x="553.85" y="124" width="32.46" height="8"/>
+<rect class="p359" x="586.31" y="124" width="32.46" height="8"/>
+<rect class="p360" x="618.77" y="124" width="32.46" height="8"/>
+<rect class="p368" x="651.23" y="124" width="32.46" height="8"/>
+<rect class="p369" x="683.69" y="124" width="32.46" height="8"/>
+<rect class="p362" x="716.15" y="124" width="32.46" height="8"/>
+<rect class="p335" x="748.62" y="124" width="32.46" height="8"/>
+<rect class="p333" x="781.08" y="124" width="32.46" height="8"/>
+<rect class="p332" x="813.54" y="124" width="32.46" height="8"/>
 <rect class="snake" x="1" y="1" width="14" height="14" rx="4" style="animation-delay:0ms"/>
 <rect class="snake" x="2" y="2" width="12" height="12" rx="4" style="animation-delay:-14300ms"/>
 <rect class="snake" x="2.5" y="2.5" width="11" height="11" rx="4" style="animation-delay:-14200ms"/>
