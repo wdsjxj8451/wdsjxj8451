@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/sunset.gif" width="100%" alt="A cat on a fence looks out across the bay from a seaside cottage.">
+  <img src="./assets/night.gif" width="100%" alt="A cat on a fence looks out across the bay from a seaside cottage.">
 </p>
 
 <h2 align="center">hey, i'm mc_xiaojin.</h2>
@@ -19,11 +19,11 @@
 
 <table>
 <tr><th>Pull request</th><th>Contribution</th><th>Status</th></tr>
-<tr><td><a href="https://github.com/yetone/alma/pull/127">yetone/alma#127</a></td><td>fix(desktop-native): show unread replies and requests from Alma’s main chat</td><td>Merged</td></tr>
-<tr><td><a href="https://github.com/yetone/alma/pull/129">yetone/alma#129</a></td><td>fix(desktop-native): keep Save configuration visible while editing a project</td><td>Merged</td></tr>
-<tr><td><a href="https://github.com/yetone/alma/pull/128">yetone/alma#128</a></td><td>fix(desktop-native): show Herdr agents in Project and GTD sidebars</td><td>Merged</td></tr>
-<tr><td><a href="https://github.com/Ciao1019/ArcMD/pull/364">Ciao1019/ArcMD#364</a></td><td>fix(editor): honor URL decoding in the link editor</td><td>Merged</td></tr>
-<tr><td><a href="https://github.com/du2333/flare-stack-blog/pull/347">du2333/flare-stack-blog#347</a></td><td>feat(posts): import Markdown files and their images as drafts</td><td>Merged</td></tr>
+<tr><td><a href="https://github.com/yetone/alma/pull/984">yetone/alma#984</a></td><td>fix(swarm): validate agent before creating board and parse pane IDs (#953)</td><td>Open</td></tr>
+<tr><td><a href="https://github.com/yetone/alma/pull/978">yetone/alma#978</a></td><td>fix(context): restore reverted file memory (#952)</td><td>Open</td></tr>
+<tr><td><a href="https://github.com/yetone/alma/pull/977">yetone/alma#977</a></td><td>fix(personal): keep dispatch reports in their source thread (#969)</td><td>Open</td></tr>
+<tr><td><a href="https://github.com/yetone/alma/pull/976">yetone/alma#976</a></td><td>fix(providers): make predefined provider creation idempotent (#959)</td><td>Open</td></tr>
+<tr><td><a href="https://github.com/yetone/alma/pull/974">yetone/alma#974</a></td><td>fix(personal): complete Alma proactive setting sync (#635)</td><td>Open</td></tr>
 </table>
 
 <!-- contributions:end -->
